@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Funded Dashboard — FundingBets</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link href="[fonts.googleapis.com](https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap)" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <div class="logo">FundingBets</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="evaluate.html">Evaluation</a>
+      <a href="dashboard.html" class="active">Dashboard</a>
+      <a href="admin.html">Admin</a>
+      <a href="compliance.html">Compliance</a>
+    </nav>
+    <button class="btn" id="pauseBtn">Pause Trading</button>
+  </div>
+</header>
+
+<section class="container">
+  <h1>Funded Account</h1>
+
+  <div class="grid-4">
+    <div class="card center">
+      <div class="kpi" id="bankrollKpi">₹500,000</div>
+      <div class="label">Bankroll</div>
+    </div>
+    <div class="card center">
+      <div class="kpi" id="pnlKpi">₹+18,450</div>
+      <div class="label">MTD P&L</div>
+    </div>
+    <div class="card center">
+      <div class="kpi" id="ddKpi">-6.4%</div>
+      <div class="label">Max Drawdown</div>
+    </div>
+    <div class="card center">
+      <div class="kpi" id="splitKpi">60/40</div>
+      <div class="label">Bettor/Firm Split</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>Open/Recent Bets</h3>
+    <table class="table" id="betsTable">
+      <thead>
+        <tr>
+          <th>Time</th><th>League</th><th>Market</th><th>Selection</th><th>Odds</th><th>Stake</th><th>Status</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <div class="card">
+    <h3>Risk Limits</h3>
+    <ul>
+      <li>Per-bet stake cap: 0.5% of bankroll</li>
+      <li>Daily loss limit: 8% — auto scale-down at 5%</li>
+      <li>Per-league exposure: max 25% of bankroll</li>
+      <li>Live props: allowed on approved list only</li>
+    </ul>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div>For demo use. Figures simulated.</div>
+  </div>
+</footer>
+
+<script src="demo-data.js"></script>
+<script src="dashboard.js"></script>
+</body>
+</html>

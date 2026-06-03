@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Admin — FundingBets</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link href="[fonts.googleapis.com](https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap)" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <div class="logo">FundingBets</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="evaluate.html">Evaluation</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="admin.html" class="active">Admin</a>
+      <a href="compliance.html">Compliance</a>
+    </nav>
+  </div>
+</header>
+
+<section class="container">
+  <h1>Admin Panel (Demo)</h1>
+
+  <div class="grid-2">
+    <div class="card">
+      <h3>Applicants</h3>
+      <table class="table" id="applicantsTable">
+        <thead><tr><th>Name</th><th>Bets</th><th>Avg CLV</th><th>ROI</th><th>Status</th><th>Action</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <div class="card">
+      <h3>Allocations</h3>
+      <table class="table" id="allocationsTable">
+        <thead><tr><th>Bettor</th><th>Bankroll</th><th>Limits</th><th>State</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div>Demo. No real accounts.</div>
+  </div>
+</footer>
+
+<script src="demo-data.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>

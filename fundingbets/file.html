@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Evaluation — FundingBets</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link href="[fonts.googleapis.com](https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap)" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <div class="logo">FundingBets</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="evaluate.html" class="active">Evaluation</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="admin.html">Admin</a>
+      <a href="compliance.html">Compliance</a>
+    </nav>
+    <a class="btn primary" href="dashboard.html">Demo Login</a>
+  </div>
+</header>
+
+<section class="container">
+  <h1>Evaluation Program</h1>
+  <p>We evaluate edge using CLV, ROI after vig/fees, and risk discipline. Upload a CSV or use the demo dataset to simulate metrics.</p>
+
+  <div class="card">
+    <h3>Upload Bets</h3>
+    <input type="file" id="fileInput" accept=".csv" />
+    <p class="hint">CSV columns: timestamp, league, market, selection, odds_open, odds_close, stake, outcome(W/L/P)</p>
+    <button class="btn" id="simulateBtn">Simulate</button>
+  </div>
+
+  <div class="grid-3">
+    <div class="card center">
+      <div class="kpi" id="kpiCLV">0.0%</div>
+      <div class="label">Average CLV</div>
+    </div>
+    <div class="card center">
+      <div class="kpi" id="kpiROI">0.0%</div>
+      <div class="label">ROI (net)</div>
+    </div>
+    <div class="card center">
+      <div class="kpi" id="kpiBets">0</div>
+      <div class="label">Bets evaluated</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>Risk Grade</h3>
+    <div id="riskGrade">–</div>
+    <p class="hint">Grade based on drawdown, variance, and correlation across markets.</p>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div>Demo only. Do not use for real betting decisions.</div>
+  </div>
+</footer>
+
+<script src="demo-data.js"></script>
+<script src="evaluation.js"></script>
+</body>
+</html>
